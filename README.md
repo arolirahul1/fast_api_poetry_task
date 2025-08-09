@@ -38,3 +38,4 @@ docker build -t fastapi-poetry-actions-starter:local .
 docker run -p 8000:8000 fastapi-poetry-actions-starter:local
 ```
 
+# Just for testing github actions, I have added this line.
